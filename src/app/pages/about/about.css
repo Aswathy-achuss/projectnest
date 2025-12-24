@@ -1,0 +1,63 @@
+#img{
+  width: 150px;
+  height: 150px;
+  
+  object-fit: cover;
+  margin-right: 15px
+}
+
+
+.tt{
+    text-align: center;
+}
+
+
+.mov {
+  width: 150px;
+  height: 150px;
+  object-fit: cover;
+  margin-right: 15px
+}
+#hme{
+  text-align: center;
+  font-size: 28px;
+  margin-bottom: 20px;
+  color: #122a5e;
+  text-decoration-line: underline;
+}
+
+#pme{
+  text-align: center;
+  font-size: 16px;
+  line-height: 1.7;
+  color: #374151;
+  margin-bottom: 30px;
+}
+
+.carousel-img {
+  width: 60%;         
+  height: auto;       
+  margin: auto;        
+  display: block;
+}
+
+.img{
+    width: 60%;         
+  height: auto;       
+  margin: auto;        
+  display: block;
+}
+
+#h{
+  text-align: center;
+  font-size: 28px;
+  margin-bottom: 20px;
+  text-decoration-line: underline;
+  text-decoration: solid;
+}
+
+#logo{
+  max-width: 180px;
+  width: 100%;
+  height: auto;
+}

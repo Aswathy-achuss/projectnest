@@ -1,0 +1,15 @@
+#hme{
+  text-align: center;
+  font-size: 28px;
+  margin-bottom: 20px;
+  color: #122a5e;
+  text-decoration-line: underline;
+}
+
+#pme{
+  text-align: center;
+  font-size: 16px;
+  line-height: 1.7;
+  color: #374151;
+  margin-bottom: 30px;
+}

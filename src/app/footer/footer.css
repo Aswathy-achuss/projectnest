@@ -1,0 +1,23 @@
+#footer {
+  background-color: #0a2c76;
+  color: #d1d5db;
+  text-align: center;
+  padding: 30px 20px;
+  margin-top: 50px;
+}
+
+#footer p {
+  margin-bottom: 10px;
+  font-size: 14px;
+}
+
+#footerlinks a {
+  color: #818cf8;
+  margin: 0 12px;
+  text-decoration: none;
+  font-weight: 500;
+}
+
+#footerlinks a:hover {
+  color: #ffffff;
+}
